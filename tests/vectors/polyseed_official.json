@@ -1,0 +1,26 @@
+{
+"source": "https://github.com/tevador/polyseed/blob/77fb6baa354e4344a7d1279d84b58843ef606837/tests/tests.c",
+"license": "Apache-2.0",
+"seeds": [
+{"language": "English", "random": "dd76e7359a0ded37cd0ff0f3c829a5ae0167f3", "time": 1638446400, "phrase": "raven tail swear infant grief assist regular lamp duck valid someone little harsh puppy airport language"},
+{"language": "Spanish", "random": "5a2b02df7db21fcbe6ec6df137d54c7b20fd2b", "time": 3118651200, "phrase": "eje fin parte célebre tabú pestaña lienzo puma prisión hora regalo lengua existir lápiz lote sonoro"}
+],
+"phrases": [
+{"language": "English", "name": "en1", "phrase": "raven tail swear infant grief assist regular lamp duck valid someone little harsh puppy airport language", "status": "Ok"},
+{"language": "English", "name": "en2", "phrase": "rave tail swea infan grie assi regul lamp duck vali some litt hars pupp airp langua", "status": "Ok"},
+{"language": "English", "name": "en3", "phrase": "ravexxx tail swea infan grie assi regul lamp duck vali some litt hars pupp airp langua", "status": "UnknownWord"},
+{"language": "English", "name": "en4", "phrase": "raven tail swear infantile grief assist regular lamp duck valid someone little harsh puppy airport language", "status": "UnknownWord"},
+{"language": "English", "name": "en5", "phrase": "raven tail swear infant grief assist regular lamp duck valid someone little harsh puppy airport language ", "status": "Ok"},
+{"language": "Spanish", "name": "es1", "phrase": "eje fin parte célebre tabú pestaña lienzo puma prisión hora regalo lengua existir lápiz lote sonoro", "status": "Ok"},
+{"language": "Spanish", "name": "es2", "phrase": "eje fin parte celebre tabu pestana lienzo puma prision hora regalo lengua existir lapiz lote sonoro", "status": "Ok"},
+{"language": "Spanish", "name": "es3", "phrase": "eje fin part cele tabu pest lien puma pris hora rega leng exis lapi lote sono", "status": "Ok"},
+{"language": "Spanish", "name": "es4", "phrase": "ejexxx fin part cele tabu pest lien puma pris hora rega leng exis lapi lote sono", "status": "UnknownWord"},
+{"language": "Spanish", "name": "es5", "phrase": "eje fin part cele tab pest lien puma pris hora rega leng exis lapi lote sono", "status": "UnknownWord"},
+{"language": "Spanish", "name": "es6", "phrase": "eje fin part céle tabú pestañ lien puma prisió hora rega leng exis lápi lote sono", "status": "Ok"},
+{"language": "Spanish", "name": "es_mult", "phrase": "impo sort usua cabi venu nobl oliv clim cont barr marc auto prod vaca torn fati", "status": "Ok"},
+{"language": "Chinese (Simplified)", "name": "zh_mult", "phrase": "殊 福 女 塞 答 追 看 拌 招 梯 享 箭 童 血 群 腿", "status": "Ok"},
+{"language": "Chinese (Traditional)", "name": "zh_mult", "phrase": "殊 福 女 塞 答 追 看 拌 招 梯 享 箭 童 血 群 腿", "status": "Ok"},
+{"language": "English", "name": "garbage1", "phrase": "xxx xxx", "status": "WordCount"},
+{"language": "English", "name": "garbage2", "phrase": "xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx ", "status": "WordCount"}
+]
+}

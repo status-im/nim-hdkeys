@@ -1,0 +1,46 @@
+{
+"sources": {"monero": "https://github.com/monero-project/monero/blob/83d90c7cc73856b56d61be755d81c9b3cc14a875/tests/functional_tests/wallet.py (BSD-3-Clause)", "monero-oxide": "https://github.com/monero-oxide/monero-wallet-util/blob/011f90d73f79bd96cc29f524e3a55d2cf9a5d7b1/polyseed/src/tests.rs (MIT)", "bip_utils": "https://github.com/ebellocchia/bip_utils/blob/fbc571269bfef77f12fd3de37b7cb1e913953da0/tests/monero/mnemonic_polyseed/test_monero_polyseed_mnemonic.py (MIT), without a duplicate and an encrypted French phrase that has a typing error"},
+"monero": [
+{"language": "English", "phrase": "pulse tone truth head invite orphan sock wet crumble oven price corn pilot antenna luxury strategy", "birthday": 1783033776}
+],
+"monero-oxide": [
+{"language": "English", "random": "dd76e7359a0ded37cd0ff0f3c829a5ae016733", "time": 1638446400, "phrase": "raven tail swear infant grief assist regular lamp duck valid someone little harsh puppy airport language"},
+{"language": "Spanish", "random": "5a2b02df7db21fcbe6ec6df137d54c7b20fd2b", "time": 3118651200, "phrase": "eje fin parte célebre tabú pestaña lienzo puma prisión hora regalo lengua existir lápiz lote sonoro"},
+{"language": "French", "random": "11cfd870324b26657342c37360c424a14a050b", "time": 1679314966, "phrase": "valable arracher décaler jeudi amusant dresser mener épaissir risible prouesse réserve ampleur ajuster muter caméra enchère"},
+{"language": "Italian", "random": "7ecc57c9b4652d4e31428f62bec91cfd555006", "time": 1679316358, "phrase": "caduco midollo copione meninge isotopo illogico riflesso tartaruga fermento olandese normale tristezza episodio voragine forbito achille"},
+{"language": "Portuguese", "random": "45473063711376cae38f1b3eba18c874124e1d", "time": 1679316657, "phrase": "caverna custear azedo adeus senador apertada sedoso omitir sujeito aurora videira molho cartaz gesso dentista tapar"},
+{"language": "Czech", "random": "7ac8a4efd62d9c3c4c02e350d32326df37821c", "time": 1679316898, "phrase": "usmrtit nora dotaz komunita zavalit funkce mzda sotva akce vesta kabel herna stodola uvolnit ustrnout email"},
+{"language": "Korean", "random": "684663fda420298f42ed94b2c512ed38ddf12b", "time": 1679317073, "phrase": "전망 선풍기 국제 무궁화 설사 기름 이론적 해안 절망 예선 지우개 보관 절망 말기 시각 귀신"},
+{"language": "Japanese", "random": "94e6665518a6286c6e3ba508a2279eb62b771f", "time": 1679318722, "phrase": "うちあわせ ちつじょ つごう しはい けんこう とおる てみやげ はんとし たんとう といれ おさない おさえる むかう ぬぐう なふだ せまる"},
+{"language": "Chinese (Traditional)", "random": "b1594f585987ab0fd5a31da1f0d377dae5283f", "time": 1679426433, "phrase": "亂 挖 斤 柄 代 圈 枝 轄 魯 論 函 開 勘 番 榮 壁"},
+{"language": "Chinese (Simplified)", "random": "21cdd366f337b89b8d1bc1df9fe73047c22b03", "time": 1679426817, "phrase": "啊 百 族 府 票 划 伪 仓 叶 虾 借 溜 晨 左 等 鬼"},
+{"language": "Spanish", "random": "dbfce25fe09b68a340e01c62417eeef43ad518", "time": 1701511650, "phrase": "impo sort usua cabi venu nobl oliv clim cont barr marc auto prod vaca torn fati"}
+],
+"monero-oxide-key": [
+{"phrase": "comic blanket chair inject end snow rural improve cereal better initial replace ribbon brother gather unaware", "key": "d85225a4fc7aaa3d3498831ab5e2bf83cc03f2e1e5af2597128f35af88112f7e"}
+],
+"monero-oxide-features": [
+{"phrase": "include domain claim resemble urban hire lunch bird crucial fire best wife ring warm ignore model"}
+],
+"bip_utils": [
+{"language": "English", "random": "64b61f808a53fd0033c59f7cbefa40040ede30", "time": 1769885046, "phrase": "goddess goose success way card fatigue village adapt vanish palm very use mosquito advice derive umbrella", "key": "b4065b99aab59820d945e9fb373f8348e4b9b9256b469634f7bb8925720785db"},
+{"language": "French", "random": "d9b8bf3539b5e67dcc2db6fa820013d535f513", "time": 1769885046, "phrase": "aménager séjour strict unifier édifier pénétrer mensonge signal ambre période terrible bolide adepte saisir science enlever", "key": "30b6e09804593c2f087f7c6237f8bb1be50be9235121e5d9d1adbeeaed65f7a2"},
+{"language": "Italian", "random": "24ee6a3994ff98ee5a41b6e9a55aef49ba0136", "time": 1748847078, "phrase": "magico canapa ritardo poderoso illogico zucchero icona tesi ombra rinforzo potassio foresta rollio esercito tombola birra", "key": "951aefdc90c9099f3c6db65f885cc400d3d5bed9599fd7ff894e70b52caddba4"},
+{"language": "Portuguese", "random": "0b8a11623f108d9378b4898cc6b4f206afd302", "time": 1748847078, "phrase": "sonhador alecrim boreal argola lesma anagrama chave chumbo caixote juba caule foguete comando adjunto poluente capricho", "key": "268f74831e2c36ab2ddcd2906501c7b6340d2af41713ea0cd68a287cb9cd10c4"},
+{"language": "Korean", "random": "61b026a390ceffaafafa0d91a0a73decdae00e", "time": 1769885046, "phrase": "한문 삼십 제작 성별 퇴근 차라리 흐름 자동 정성 계층 박수 결정 차선 하숙집 센티미터 갈증", "key": "7f8c6afe5ccb2bdb17921f09d8d374b6061026d08d078bead1257ddc41de803f"},
+{"language": "Chinese (Simplified)", "random": "5945337c834b7265b9086e82267f35ad711627", "time": 1769885046, "phrase": "录 罗 意 标 色 范 锁 汽 举 倍 部 乱 驱 栏 浅 迫", "key": "2e4ae471382d7bd0f46a34062c0441bdaf035e5994cc6c57c76c6935e0ae2839"},
+{"language": "Chinese (Traditional)", "random": "0607a103aa98cfce38c1fa67ce5eae71548320", "time": 1769885046, "phrase": "善 產 放 表 仗 藏 蘇 弓 音 徙 盪 穆 緣 套 站 候", "key": "a81fe6d22722a6bed00d2dda64fe9c09eac37feabeb2845c6590e21ce75f3c92"}
+],
+"bip_utils-coins": [
+{"language": "English", "phrase": "pill balance eternal hungry candy luggage beyond tide search tomato squirrel atom toy pepper exile veteran"},
+{"language": "English", "phrase": "airport easy regular matter poverty help worry trigger argue catch slogan mesh shoulder drop hunt wealth"}
+],
+"bip_utils-encrypted": [
+{"language": "English", "phrase": "goddess goose success way card fatigue village adapt vanish palm very use mosquito advice derive umbrell", "password": "my_password", "encrypted": "science shell void cruel traffic travel ribbon adult speak seat cup view knock oak lens early"},
+{"language": "Italian", "phrase": "magico canapa ritardo poderoso illogico zucchero icona tesi ombra rinforzo potassio foresta rollio esercito tombola birra", "password": "my_password", "encrypted": "sociale mulatto oscurare lanterna pimpante etnico colmato terrazzo renna trespolo gregge esigente femmina spronato florido ridicolo"},
+{"language": "Portuguese", "phrase": "sonhador alecrim boreal argola lesma anagrama chave chumbo caixote juba caule foguete comando adjunto poluente capricho", "password": "my_password", "encrypted": "cultura nupcial adepto secular desviar muscular hesitar chocalho alicate roseira urso gralha sagrada luva aclamar marmita"},
+{"language": "Korean", "phrase": "한문 삼십 제작 성별 퇴근 차라리 흐름 자동 정성 계층 박수 결정 차선 하숙집 센티미터 갈증", "password": "my_password", "encrypted": "본인 제일 하천 이별 기본 시중 장래 자격 원인 별명 아나운서 교장 낙엽 실수 창가 인체"},
+{"language": "Chinese (Simplified)", "phrase": "录 罗 意 标 色 范 锁 汽 举 倍 部 乱 驱 栏 浅 迫", "password": "my_password", "encrypted": "陕 萄 查 莲 叙 卿 刀 终 啊 青 叛 赶 更 官 堂 疗"},
+{"language": "Chinese (Traditional)", "phrase": "善 產 放 表 仗 藏 蘇 弓 音 徙 盪 穆 緣 套 站 候", "password": "my_password", "encrypted": "臂 壯 半 虧 律 況 憲 酷 你 拖 測 檔 談 煮 脆 婦"}
+]
+}
