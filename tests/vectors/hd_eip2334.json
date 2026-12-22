@@ -1,0 +1,19 @@
+{
+"sources": {"mnemonics": "https://github.com/status-im/nimbus-eth2/blob/b099415e4baa444d6d954cfa53e24204ba44d4ef/tests/test_keystore.nim (MIT OR Apache-2.0; values from eth2.0-deposit-cli)", "accounts, paths": "https://github.com/ethpandaops/eth2-val-tools/blob/a75bec2fb3a8c03887612f56d03e253c9372c401/internal/blskey/blskey_test.go (MIT)", "keys": "https://github.com/wealdtech/ethdo/blob/5c31e4907605f351804d1dff88469f2100486e11/util/account_test.go (Apache-2.0)"},
+"mnemonics": [
+{"mnemonic": "camera dad smile sail injury warfare grid kiwi report minute fold slot before stem firm wet vague shove version medal one alley vibrant mushroom", "passphrase": "", "seed": "60043d6e1efe0eea2ef1c8e7d4bb2d79cb27d3403e992b6058998c27c373cfb6fe047b11405360bb224803726fd6b0ee9e3335ae7d9032e6cb49baf08697cf2a", "master": "54aea900840c22ee821ca4f67ba57392d7c3e3d4fc54a6343940c12404226eb7", "signing": ["261610f7cb44fd17da74b1d0018db0bf311cfb0d30fd6bc7879d3db022a1ac7d", "3ee523f969f9e0eed10ec62a4b816d94e28947fc1c55ba791555b83baef23b43", "05935491479f8ad8887c4bf64e69fddf9c2d42848bb8a98170a5fe41e94c4122"], "withdrawal": ["0924b5928633a6712a392a8172bd0b3ce6b591491ed4b448d51b460d293258e1", "4925c51f41cd275c70ec878a35a6640e69d1d9360f3dcf6400692a670bda27c2", "56b158b3b170e9c339b94b895afc28964a0b6d7a0809a39b558ca8b6688487cd"]},
+{"mnemonic": "swear umbrella lesson couch void gentle rocket valley distance match floor rocket flag solve muscle common modify target city youth pottery predict flip ghost", "passphrase": "abracadabra!@#$%^7890", "seed": "f129c3ac003a07e54974d8dbeb08d20c2343fc516e0e3704570c500a4b6ed98bad2e6fec6a3b9a88076c17feaa0d01163855578cb08bae53860d0ae2558cf03e", "signing": ["16059302897bc6ecdb9cdac9bb27f34cc996e04b75143c73742aa5975bfaeae7", "49a5fa9536ebb96253d420a4a9e9f054dc872d2a49884d46995b39b8147fd5e3", "1445cec3861d7cbf80e409d79aeee131622dcb0c815ff97ceab2515e14c41a1a"], "withdrawal": ["1c28b8e41e5cb2f983780eabb77c927e804d1f7aaffcaaf5593538885a658e8a", "70068f12a854370d18284884df62d3911af2f85d0be29cb071ec78c6ec564695", "1ccd5dce4c842bd3f65bbd59a382662e689fcf01ddc39aaaf2dcc7d073f11a93"]}
+],
+"accounts": [
+{"seed": "5eb00bbddcf069084889a8ab9155568165f5c453ccb85e70811aaed6f6da5fc19a5ac40b389cd370d086206dec8aa6c43daea6690f20ad3d8d48b2d2ce9e38e4", "account": 0, "signingPublic": "b3e445d43871965d890a398f719348a1405ac72e35b92727cc570026f54471af7ea7b2040622a8fd0b5bfb2a209b5911", "withdrawalCredentials": "00eca1f12f398e3ceef109f5f76d8e99f9105e800a90390f1a18895919fd4b3b"},
+{"seed": "5eb00bbddcf069084889a8ab9155568165f5c453ccb85e70811aaed6f6da5fc19a5ac40b389cd370d086206dec8aa6c43daea6690f20ad3d8d48b2d2ce9e38e4", "account": 1, "signingPublic": "aeb399bf5648b0e9980c1731824c269631a41320c3d7f730c40587e1a37a5e1c8b5755fd90080a7b3fb90d3fd419c0a7", "withdrawalCredentials": "00477335d95376155e8f46b2fc1f227335fed21c702c9b457306c68b147333d2"}
+],
+"paths": [
+{"account": 0, "signing": "m/12381/3600/0/0/0", "withdrawal": "m/12381/3600/0/0"},
+{"account": 1, "signing": "m/12381/3600/1/0/0", "withdrawal": "m/12381/3600/1/0"},
+{"account": 4294967295, "signing": "m/12381/3600/4294967295/0/0", "withdrawal": "m/12381/3600/4294967295/0"}
+],
+"keys": [
+{"mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon art", "path": "m/12381/3600/0/0", "private": "068dce0c90cb428ab37a74af0191eac49648035f1aaef077734b91e05985ec55", "public": "99b1f1d84d76185466d86c34bde1101316afddae76217aa86cd066979b19858c2c9d9e56eebc1e067ac54277a61790db"}
+]
+}

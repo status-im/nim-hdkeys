@@ -1,0 +1,3 @@
+# These files are hashed at compile time or compared byte by byte in tests
+*.txt -text
+tests/vectors/** -text

@@ -1,0 +1,39 @@
+{
+"sources": {"keys 1 to 5": "https://github.com/meherett/python-bip38/blob/ef8e809289d4b091fa718571f6416602c0403de7/tests/data/values.json (MIT)", "key 6, invalid 1 to 7": "https://github.com/bitcoinjs/bip38/blob/4792c07d632a80828d784244423c6bd99e13023d/test/fixtures.json (MIT)", "invalid 8 to 26": "https://github.com/ebellocchia/bip_utils/tree/fbc571269bfef77f12fd3de37b7cb1e913953da0/tests/bip/bip38 (MIT), with the kind of error added"},
+"keys": [
+  {"passphrase": "TestingOneTwoThree", "encrypted": "6PRL8jj6dLQjBBJjHMdUKLSNLEpjTyAfmt8GnCnfT87NeQ2BU5eAW1tcsS", "wif": "938jwjergAxARSWx2YSt9nSBWBz24h8gLhv7EUfgEP1wpMLg6iX", "testnet": true},
+  {"passphrase": "TestingOneTwoThree", "encrypted": "6PYVB5nHnumbUua1UmsAMPHWHa76Ci48MY79aKYnpKmwxeGqHU2XpXtKvo", "wif": "cURAYbG6FtvUasdBsooEmmY9MqUfhJ8tdybQWV7iA4BAwunCT2Fu", "testnet": true},
+  {"passphrase": "MOLON LABE", "encrypted": "6PnQDk5XngQugiy1Fi2kzzgKAQrxZrtQDGNFiQTMamjiJcjBT4LhXdnhNf", "wif": "KwoUVBtaYkT7x3ypLfULUVowcYhSUY36KNw9qwCe5QBpoSTsifsK", "testnet": false},
+  {"passphrase": "TestingOneTwoThree", "encrypted": "6PYPSxToG1Mz2a2NCFjqCQ9Fp5YmUYrwLLFY3B1p1oTC1fNFMj4v7hg8ZT", "wif": "KwDmZ7ZitK4CSmS8LctpMAbJpGU4qbNm4GeVwmfxfQxQ3SDh1ZU8", "testnet": false},
+  {"passphrase": "MOLON LABE", "encrypted": "6PnRgbHq8rHEE7dR4ZhYxB8D5RvWD3UketbS3Dg4jFDPY7a2e7vjf6PsTe", "wif": "L1qhtruFpEKEiveiM1Q8VLbhA4hWB5PRC8Bd2Rzv8UZmHiMYy31R", "testnet": false},
+  {"passphrase": "qwerty", "encrypted": "6PnU5voARjBBykwSddwCdcn6Eu9EcsK24Gs5zWxbJbPZYW7eiYQP8XgKbN", "wif": "KxqRtpd9vFju297ACPKHrGkgXuberTveZPXbRDiQ3MXZycSQYtjc", "testnet": false}
+],
+"invalid": [
+  {"text": "6PgGWtx25kUg8QWvwuJAgorN6k9FbE25rv5dMRwu5SKMnfpfVe5marXXXX", "error": "Checksum"},
+  {"text": "QmxDezFMDL7ExfYmsETsQXAtBbw5YE1CDyA8pm1AGpMpVVUpsVy1yXv4VTL", "error": "Encoding"},
+  {"text": "2DnNxWcx4Prn8wmjbkvtYGDALsq8BMWxQ33KnXkeH8vrxE41psDLXRmK3", "error": "Encoding"},
+  {"text": "AfE1YY4Wr2FLAENaH9PVaLRdyk714V4rhwiJMSGyQCGFB3rhGDCs2R7c4s", "error": "Encoding"},
+  {"text": "5JjnYkbFBmUnhGeDMVhR7aSitLToe1odEfXDBeg4RMK6JmAm9g7rkm7qY3", "error": "Encoding"},
+  {"text": "5JbtdQFKSemRTqMuWrJgSfzE8AX2jdz1KiZuMmuUcv9iXha1s6UarQTciW", "error": "Encoding"},
+  {"text": "5HyV7HSYdHUgLf7w36mxMHDPH9muTgUYHEj6cEogKMuV7ae8VRM3VEg56w", "error": "Encoding"},
+  {"text": "6PYRZqGd3ecBNWQhrkyJmJGcTnUv7pmiDRxQ3ipJjenAHBNiokh2HTV1BU", "error": "Checksum"},
+  {"text": "6PYV1dQkF66uex9TVxW9JQhjsr4bHkwu1zfjHtvZD7VcJssY4awDjGgc26", "error": "Checksum"},
+  {"text": "6PYNKZ1EAgYgmQfmNVamxyXVWHzK5s6DGhwP4J5o44cvXdoY7sRzhtpUeO", "error": "Encoding"},
+  {"text": "6PYltMnXvfG3oJde97zRyLYFZCYizPU5T3LwgdYJz1fRhh16bU7u6PPmY7", "error": "Encoding"},
+  {"text": "H3VYWSrgqLzqdXreTTfkL83ZJASYVFvy78q7j69nnt5WAcgMfq3eX2i", "error": "Encoding"},
+  {"text": "cGAd8AVkr5wZEQpJ7wzyc4BKerkEwiyGVPUnJ2cV6wgLhpVuXPr71eh1G1Hm7Gu", "error": "Encoding"},
+  {"text": "6SSstNWVoV33gBrLYEbxUDj7xdnWcX6SNZvCedM3812j7vLysouLGzeFz9", "error": "Encoding"},
+  {"text": "6PJQrGM5jUZ2mSug3ZKcy6W72T54dbu1wZSD8Q2TWRJ3q9qHiQPEBkafwL", "error": "Flags"},
+  {"text": "6PYTRmk5E6ddFqtiPZZu6BpZ1LXAVazbvkmUys9R2qz6o3eSsW9GDknHNu", "error": "Passphrase"},
+  {"text": "6PfXER1HkxBryQDU3iukCt6ASDH4KmXiLN9ukLuFpY45PFPvacKqX5QrLn", "error": "Checksum"},
+  {"text": "6PnWzB9iU2fftjn1BcnMEGDefCfZHqCJNLcntxSnVoH7EiaQ32DnzG5rCG", "error": "Checksum"},
+  {"text": "6PflGnQs6VZnrNpmVKfjotbnQuaJK4KZoPFrAjx1JMJUa1Ft8gnf5WxfKd", "error": "Encoding"},
+  {"text": "6PgGWtx25kUg8QWvwuJAgOrN6k9FbE25rv5dMRwu5SKMnfpfVe5mar2ngH", "error": "Encoding"},
+  {"text": "2DsBJdAmt8SxyPV1vGDco4ZA61tCLfK9AoKdxMhWQpPqWF4SPGXJ748Vz", "error": "Encoding"},
+  {"text": "QoZvdXXE7NRr3A7fN4ggxZg3vRje28mQKeWXpDXAinaaaikkMtmdZBPWu2i", "error": "Encoding"},
+  {"text": "6Qkh8pdHhKVwawiiMhxDGXzWqmy25L8BHr1GsoSFXVFKvpxtSz9dvx7ecE", "error": "Encoding"},
+  {"text": "6PniVNh9a23BzarikZQphPJr3JnwPksaUByrH9TVkoyztCpJ1RhDZ4xAYH", "error": "Flags"},
+  {"text": "6PnuCXqo9z6LTBtCzCiLped1Y5wRc2EcicC3cwH7fpMwxsmYXzuk6W8ogs", "error": "Flags"},
+  {"text": "6PnNkEe2haex3HfxCfiKVi3VzGYrAKZGCCk55ZJbAEVh4ECZBhkVogqTVC", "error": "Passphrase"}
+]
+}

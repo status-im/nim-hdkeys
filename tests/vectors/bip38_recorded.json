@@ -1,0 +1,15 @@
+{
+"source": "A separate Python implementation of BIP-38 on hashlib.scrypt and pyca/cryptography, which also gives the published vectors",
+"license": "our own",
+"keys": [
+  {"passphrase": "Lot and compressed", "encrypted": "6PoNXsPuErfnFrUTvMcm17LFg39ZcfZwPyBpzw4a38Jh7R5dJWudHfBg66", "wif": "L1zeatTVDVneNr1tCf82VjcmP9AN2x7RYGnV7eEh53yvMtmW9TtW", "testnet": false}
+],
+"rejected": [
+  {"passphrase": "x", "encrypted": "6PYK1EHJkmqHFzLevCK2JRtgzZrbchwT8eGed329r2XBWfp8CVQf16wfVJ"},
+  {"passphrase": "x", "encrypted": "6PYK1EHJk2QJVRY6UQVhP4mdmxGLwVzVNTF9YTKgNt68rCTK2iiJz1KBtw"},
+  {"passphrase": "x", "encrypted": "6PYQSKTGvHeHJLW7WJ4DHRhe1e7pf5o6pD5VNBLYuJ1MdmNmjfbMZgVN6B"},
+  {"passphrase": "x", "encrypted": "6PYQVBx2gJEhk2wDh9G3AdxPuHjTRFJRJA5dL1UnPwLSk2xbyoaRBpRET1"},
+  {"passphrase": "x", "encrypted": "6PYQVCbkYQLaSQGbn8J8HJCgjNbEad9QA8JAdqZQpz6UzMwafEtyn3tzXx"},
+  {"passphrase": "x", "encrypted": "6PYQVCbu66F2NtgEv2E43vDtkF1rcEfDNxRvPrzYckdj2Tcb216tEphcRi"}
+]
+}

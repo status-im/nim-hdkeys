@@ -1,0 +1,20 @@
+{
+"source": "https://github.com/monero-project/monero/tree/83d90c7cc73856b56d61be755d81c9b3cc14a875 (tests/unit_tests/mnemonics.cpp, tests/functional_tests/wallet.py)",
+"license": "BSD-3-Clause",
+"phrases": [
+{"language": "English", "phrase": "pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma", "key": "3b0400003b0400003b0400003b0400003b0400003b0400003b0400003b040000"},
+{"language": "Spanish", "phrase": "pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma pluma", "key": "b4050000b4050000b4050000b4050000b4050000b4050000b4050000b4050000"},
+{"language": "English", "phrase": "velvet lymph giddy number token physics poetry unquoted nibs useful sabotage limits benches lifestyle eden nitrogen anvil fewest avoid batch vials washing fences goat unquoted", "key": "148d78d2aba7dbca5cd8f6abcfb0b3c009ffbdbea1ff373d50ed94d78286640e"},
+{"language": "English", "phrase": "peeled mixture ionic radar utopia puddle buying illness nuns gadget river spout cavernous bounced paradise drunk looking cottage jump tequila melting went winter adjust spout", "key": ""},
+{"language": "French", "phrase": "jungle rapport rang koala pire demain soupe queue sondage essai rustre palace truite ficher neveu vent sorte puma membre affirmer borner notice papier pincer ficher", "key": ""},
+{"language": "Portuguese", "phrase": "cinzento luxuriante leonardo gnostico digressao cupula fifa broxar iniquo louvor ovario dorsal ideologo besuntar decurso rosto susto lemure unheiro pagodeiro nitroglicerina eclusa mazurca bigorna gnostico", "key": ""},
+{"language": "German", "phrase": "Neubau umarmen Abart umarmen Turban feilen Brett Bargeld Episode Milchkuh Substanz Jahr Armband Maibaum Tand Grünalge Tabak erziehen Federboa Lobrede Tenor Leuchter Curry Diskurs Tenor", "key": ""},
+{"language": "English", "phrase": "crim bam scamp gna limi woma wron tuit birth mundane donuts square cohesive dolphin titans narrate fue saved wrap aloof magic mirr toget upda wra", "key": ""},
+{"language": "English (old)", "phrase": "eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye", "key": ""}
+],
+"unchecked": [
+{"language": "English", "phrase": "plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus", "key": ""},
+{"language": "Portuguese", "phrase": "cinzento luxuriante leonardo gnostico digressao cupula fifa broxar iniquo louvor ovario dorsal ideologo besuntar decurso rosto susto lemure unheiro pagodeiro nitroglicerina eclusa mazurca bigorna", "key": ""},
+{"language": "English (old)", "phrase": "eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye eye", "key": ""}
+]
+}

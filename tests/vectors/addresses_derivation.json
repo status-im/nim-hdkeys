@@ -1,0 +1,39 @@
+{
+ "source": "bitcoin/bips 0920e60, satoshilabs/slips 465d343, and the listed test files",
+ "license": "BIP-49: public domain; BIP-84: CC0-1.0; BIP-86: BSD-2-Clause; SLIP-132: CC-BY-SA-4.0; injective-ts, cosmjs and osmosis: Apache-2.0; vechain-sdk-js: MIT",
+ "accountColumns": ["source", "mnemonic", "coin", "purpose", "private key of account 0", "public key of account 0"],
+ "accounts": [
+  ["BIP-49", "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about", "bitcoinTestnet", "Bip49", "uprv91G7gZkzehuMVxDJTYE6tLivdF8e4rvzSu1LFfKw3b2Qx1Aj8vpoFnHdfUZ3hmi9jsvPifmZ24RTN2KhwB8BfMLTVqaBReibyaFFcTP1s9n", "upub5EFU65HtV5TeiSHmZZm7FUffBGy8UKeqp7vw43jYbvZPpoVsgU93oac7Wk3u6moKegAEWtGNF8DehrnHtv21XXEMYRUocHqguyjknFHYfgY"],
+  ["BIP-84", "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about", "bitcoin", "Bip84", "zprvAdG4iTXWBoARxkkzNpNh8r6Qag3irQB8PzEMkAFeTRXxHpbF9z4QgEvBRmfvqWvGp42t42nvgGpNgYSJA9iefm1yYNZKEm7z6qUWCroSQnE", "zpub6rFR7y4Q2AijBEqTUquhVz398htDFrtymD9xYYfG1m4wAcvPhXNfE3EfH1r1ADqtfSdVCToUG868RvUUkgDKf31mGDtKsAYz2oz2AGutZYs"],
+  ["BIP-86", "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about", "bitcoin", "Bip86", "xprv9xgqHN7yz9MwCkxsBPN5qetuNdQSUttZNKw1dcYTV4mkaAFiBVGQziHs3NRSWMkCzvgjEe3n9xV8oYywvM8at9yRqyaZVz6TYYhX98VjsUk", "xpub6BgBgsespWvERF3LHQu6CnqdvfEvtMcQjYrcRzx53QJjSxarj2afYWcLteoGVky7D3UKDP9QyrLprQ3VCECoY49yfdDEHGCtMMj92pReUsQ"],
+  ["SLIP-132", "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about", "bitcoin", "Bip44", "xprv9xpXFhFpqdQK3TmytPBqXtGSwS3DLjojFhTGht8gwAAii8py5X6pxeBnQ6ehJiyJ6nDjWGJfZ95WxByFXVkDxHXrqu53WCRGypk2ttuqncb", "xpub6BosfCnifzxcFwrSzQiqu2DBVTshkCXacvNsWGYJVVhhawA7d4R5WSWGFNbi8Aw6ZRc1brxMyWMzG3DSSSSoekkudhUd9yLb6qx39T9nMdj"],
+  ["SLIP-132", "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about", "bitcoin", "Bip49", "yprvAHwhK6RbpuS3dgCYHM5jc2ZvEKd7Bi61u9FVhYMpgMSuZS613T1xxQeKTffhrHY79hZ5PsskBjcc6C2V7DrnsMsNaGDaWev3GLRQRgV7hxF", "ypub6Ww3ibxVfGzLrAH1PNcjyAWenMTbbAosGNB6VvmSEgytSER9azLDWCxoJwW7Ke7icmizBMXrzBx9979FfaHxHcrArf3zbeJJJUZPf663zsP"],
+  ["SLIP-132", "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about", "bitcoin", "Bip84", "zprvAdG4iTXWBoARxkkzNpNh8r6Qag3irQB8PzEMkAFeTRXxHpbF9z4QgEvBRmfvqWvGp42t42nvgGpNgYSJA9iefm1yYNZKEm7z6qUWCroSQnE", "zpub6rFR7y4Q2AijBEqTUquhVz398htDFrtymD9xYYfG1m4wAcvPhXNfE3EfH1r1ADqtfSdVCToUG868RvUUkgDKf31mGDtKsAYz2oz2AGutZYs"]
+ ],
+ "addressColumns": ["source", "mnemonic", "coin", "preset", "account", "change", "index", "kind", "address"],
+ "addresses": [
+  ["BIP-49", "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about", "bitcoinTestnet", "Bip49", 0, 0, 0, "P2shP2wpkh", "2Mww8dCYPUpKHofjgcXcBCEGmniw9CoaiD2"],
+  ["BIP-84", "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about", "bitcoin", "Bip84", 0, 0, 0, "P2wpkh", "bc1qcr8te4kr609gcawutmrza0j4xv80jy8z306fyu"],
+  ["BIP-84", "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about", "bitcoin", "Bip84", 0, 0, 1, "P2wpkh", "bc1qnjg0jd8228aq7egyzacy8cys3knf9xvrerkf9g"],
+  ["BIP-84", "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about", "bitcoin", "Bip84", 0, 1, 0, "P2wpkh", "bc1q8c6fshw2dlwun7ekn9qwf37cu2rn755upcp6el"],
+  ["BIP-86", "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about", "bitcoin", "Bip86", 0, 0, 0, "P2tr", "bc1p5cyxnuxmeuwuvkwfem96lqzszd02n6xdcjrs20cac6yqjjwudpxqkedrcr"],
+  ["BIP-86", "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about", "bitcoin", "Bip86", 0, 0, 1, "P2tr", "bc1p4qhjn9zdvkux4e44uhx8tc55attvtyu358kutcqkudyccelu0was9fqzwh"],
+  ["BIP-86", "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about", "bitcoin", "Bip86", 0, 1, 0, "P2tr", "bc1p3qkhfews2uk44qtvauqyr2ttdsw7svhkl9nkm9s9c3x4ax5h60wqwruhk7"],
+  ["SLIP-132", "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about", "bitcoin", "Bip44", 0, 0, 0, "P2pkh", "1LqBGSKuX5yYUonjxT5qGfpUsXKYYWeabA"],
+  ["SLIP-132", "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about", "bitcoin", "Bip49", 0, 0, 0, "P2shP2wpkh", "37VucYSaXLCAsxYyAPfbSi9eh4iEcbShgf"],
+  ["SLIP-132", "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about", "bitcoin", "Bip84", 0, 0, 0, "P2wpkh", "bc1qcr8te4kr609gcawutmrza0j4xv80jy8z306fyu"],
+  ["InjectiveLabs/injective-ts 91edeb4 PrivateKey.spec.ts", "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about", "injective", "Bip44", 0, 0, 0, "Injective", "inj1npvwllfr9dqr8erajqqr6s0vxnk2ak55re90dz"],
+  ["cosmos/cosmjs ec55c66 directsecp256k1hdwallet.spec.ts", "special sign fit simple patrol salute grocery chicken wheat radar tonight ceiling", "cosmosHub", "Bip44", 0, 0, 0, "Cosmos", "cosmos1jhg0e7s6gn44tfc5k37kr04sznyhedtc9rzys5"],
+  ["osmosis-labs/osmosis 6972bfd tests/localosmosis/README.md", "notice oak worry limit wrap speak medal online prefer cluster roof addict wrist behave treat actual wasp year salad speed social layer crew genius", "osmosis", "Bip44", 0, 0, 0, "Cosmos", "osmo1cyyzpxplxdzkeea7kwsydadg87357qnahakaks"],
+  ["vechain/vechain-sdk-js 3d7da37 HDKey.unit.test.ts", "ignore empty bird silly journey junior ripple have guard waste between tenant", "vechain", "Bip44", 0, 0, 0, "Ethereum", "0x339Fb3C438606519E2C75bbf531fb43a0F449A70"],
+  ["vechain/vechain-sdk-js 3d7da37 HDKey.unit.test.ts", "ignore empty bird silly journey junior ripple have guard waste between tenant", "vechain", "Bip44", 0, 0, 1, "Ethereum", "0x5677099D06Bc72f9da1113aFA5e022feEc424c8E"],
+  ["vechain/vechain-sdk-js 3d7da37 HDKey.unit.test.ts", "ignore empty bird silly journey junior ripple have guard waste between tenant", "vechain", "Bip44", 0, 0, 2, "Ethereum", "0x86231b5CDCBfE751B9DdCD4Bd981fC0A48afe921"],
+  ["vechain/vechain-sdk-js 3d7da37 HDKey.unit.test.ts", "ignore empty bird silly journey junior ripple have guard waste between tenant", "vechain", "Bip44", 0, 0, 3, "Ethereum", "0xd6f184944335f26Ea59dbB603E38e2d434220fcD"],
+  ["vechain/vechain-sdk-js 3d7da37 HDKey.unit.test.ts", "ignore empty bird silly journey junior ripple have guard waste between tenant", "vechain", "Bip44", 0, 0, 4, "Ethereum", "0x2AC1a0AeCd5C80Fb5524348130ab7cf92670470A"]
+ ],
+ "bip86Leaves": [
+  ["cc8a4bc64d897bddc5fbc2f670f7a8ba0b386779106cf1223c6fc5d7cd6fc115", "a60869f0dbcf1dc659c9cecbaf8050135ea9e8cdc487053f1dc6880949dc684c"],
+  ["83dfe85a3151d2517290da461fe2815591ef69f2b18a2ce63f01697a8b313145", "a82f29944d65b86ae6b5e5cc75e294ead6c59391a1edc5e016e3498c67fc7bbb"],
+  ["399f1b2f4393f29a18c937859c5dd8a77350103157eb880f02e8c08214277cef", "882d74e5d0572d5a816cef0041a96b6c1de832f6f9676d9605c44d5e9a97d3dc"]
+ ]
+}
